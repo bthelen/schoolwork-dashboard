@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.envrc
+.env
+fixtures/raw/
+*.log
+data/
+*.code-workspace
+client_secret*.json
